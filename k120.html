@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K120 USB Controller Board - ironfiremeow's corner</title>
+  <style>
+    body {
+      background-color: rgb(59, 59, 94);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      align-items: center; 
+      color: rgb(213, 176, 176); 
+      font-family: sans-serif; 
+    }
+    
+    .content {
+      margin: 40px auto auto auto;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start; 
+      width: 100%;
+      max-width: 700px; 
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .content h2 {
+      margin: 0 0 10px 0;
+    }
+
+    .content hr {
+      width: 100%;
+      border: none;
+      border-top: 1px solid rgb(213, 176, 176);
+      margin: 10px 0 20px 0;
+    }
+
+    .content p {
+      line-height: 1.6;
+      margin: 0 0 15px 0;
+    }
+
+    .content a {
+      color: rgb(213, 176, 176);
+      text-decoration: none; 
+    }
+
+    .content a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="content">
+    <a href="./index.html" class="back-link">&larr; Back to Directory</a>
+    <h2>K120 USB Controller Board</h2>
+    <hr>
+    <p>
+      I originally found a Spanish K120 keyboard in a free garage sale near my neighborhood. 
+      The people who were giving it were moving overseas from the US since they were in the military.
+
+      It's been rotting under my desk for probably over half a year, but I decided to pull it apart.
+      The board itself isn't flashable, though that's obvious to most.
+      
+      You'd think with nothing connected there's not much use, but since the 3 LEDs for (ScrlLK, CpLK, NmLK) still function as they nomrally would when connected to PC by USB
+      you can do some neat things. 
+      
+      Simply plug the board into your computer. Assuming you have a keyboard with some of these options, press Scroll Lock for example. Assuming it works, the board should have a green LED light up. 
+      That opens up so many things!
+
+      Personally, I wrote 2 Python scipts to do some neat things.
+      Those being: Audio Reactivity, and Morse Code
+
+      If you ever do this, ensure it's keys that won't mess up whatever things you do. 
+      I chose ScrlLK and NmLK for anything I did with the LEDs, as I don't need those keys. 
+    </p>
+
+    <a href="https://www.amazon.com/dp/B01HDNW57M?plpRedirect=mhFallback&ref=clp_hp_h_sad">(Amazon) Keyboard</a>
+  </div>
+
+  <footer>I am not responsible for any damages caused by replicating what I do.</footer> 
+
+</body>
+</html>
