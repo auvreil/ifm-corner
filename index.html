@@ -13,27 +13,61 @@
       min-height: 100vh;
       align-items: center; 
       color: rgb(213, 176, 176); 
+      font-family: sans-serif; /* Optional: keeps fonts consistent across devices */
     }
     
     .content {
       margin: auto;
-      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center; /* Automatically centers every item horizontally */
+      width: 100%;
+      max-width: 400px; /* Keeps the <hr> line from stretching too wide or shrinking to 0px */
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+    .content img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .content h3 {
+      margin: 10px 0;
+    }
+
+    .content hr {
+      width: 100%;
+      border: none;
+      border-top: 1px solid rgb(213, 176, 176);
+      margin: 10px 0 15px 0;
+    }
+
+    .content a {
+      color: rgb(213, 176, 176);
+      text-decoration: none; 
+    }
+
+    .content a:hover {
+      text-decoration: underline;
     }
 
     footer {
       padding: 20px;
       font-size: 0.9rem;
       opacity: 0.8;
+      text-align: center;
     }
   </style>
 </head>
 <body>
 
   <div class="content">
-    <img style="text-align: center; transform: translateX(-25px);" src="./assets/ironfiremeowsCorner.png" alt="Ironfiremeow's Corner Logo">
-    <h3 style="text-align: center; transform: translateX(-30px);">Directory</h3>
-     <hr style="color:rgb(213, 176, 176);">
-    <a href="./unflashableBoards" style="text-align: center; transform: translateX(-35px); color:rgb(213, 176, 176);"><i>Unflashable Boards</i></a>
+    <img src="./assets/ironfiremeowsCorner.png" alt="Ironfiremeow's Corner Logo">
+    <h3>Directory</h3>
+    <hr>
+    <a href="./unflashableBoards"><i>Unflashable Boards</i></a>
   </div>
 
   <footer>I am not responsible for any damages caused by replicating what I do.</footer> 
